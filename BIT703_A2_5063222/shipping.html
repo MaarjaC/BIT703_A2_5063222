@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Aotearoa Adventure Gear - Quality outdoor and adventure equipment.">
+
+    <title>Shipping Details | Aotearoa Adventure Gear</title>
+    
+    <!-- Bootstrap CSS -->
+    <link rel="stylesheet" href="vendor/bootstrap/css/bootstrap.min.css">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="vendor/bootstrap-icons/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <!-- Website logo -->
+                <a class="navbar-brand" href="index.html">
+                    <img src="images/logo.png" alt="Aotearoa Adventure Gear" class="site-logo">
+                </a>
+
+                <!-- Mobile navigation toggle -->
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#mainNavigation"
+                    aria-controls="mainNavigation"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Navigation links and cart -->
+                <div class="collapse navbar-collapse" id="mainNavigation">
+
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Home</a>
+                            <span class="nav-separator" aria-hidden="true">|</span>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="coming-soon.html">About</a>
+                            <span class="nav-separator" aria-hidden="true">|</span>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="shop.html">Shop</a>
+                            <span class="nav-separator" aria-hidden="true">|</span>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="coming-soon.html">Help</a>
+                        </li>
+
+                        <li class="nav-item cart-nav-item ms-lg-3">
+                            <a class="btn cart-button" href="cart.html">
+                                <i class="bi bi-cart3 me-2" aria-hidden="true"></i>
+                                Your Cart
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    
+    <!-- MAIN -->
+    <main>
+
+
+        <!-- CHECKOUT PROGRESS SECTION -->
+        <section class="checkout-progress-section">
+            <div class="container">
+                <nav aria-label="Checkout progress">
+                    <div class="row g-0">
+                        <div class="col-4">
+                            <a href="cart.html" class="checkout-step checkout-step-link">
+                                1. Shopping Cart
+                            </a>
+                        </div>
+                        <div class="col-4">
+                            <div class="checkout-step active" aria-current="step">
+                                2. Shipping Details
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="checkout-step">
+                                3. Payment Options
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </section>
+
+
+        <!-- SHIPPING DETAILS SECTION -->
+        <section class="shipping-details-section">
+            <div class="container">
+                <div class="row g-5">
+
+                    <!-- Shipping form -->
+                    <div class="col-12 col-lg-8">
+                        <h2 class="section-heading">Shipping Details</h2>
+                        <hr class="long-divider">
+
+                        <form id="shipping-form">
+
+                            <!-- First name and last name -->
+                            <div class="row g-4 mb-4">
+                                <div class="col-12 col-md-6">
+                                    <label for="first-name" class="visually-hidden">
+                                        First Name
+                                    </label>
+
+                                    <input 
+                                        type="text" 
+                                        class="form-control"
+                                        id="first-name" 
+                                        name="firstName"
+                                        placeholder="First Name" 
+                                        autocomplete="given-name"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <label for="last-name" class="visually-hidden">
+                                        Last Name
+                                    </label>
+                                    
+                                    <input 
+                                        type="text" 
+                                        class="form-control"
+                                        id="last-name" 
+                                        name="lastName"
+                                        placeholder="Last Name" 
+                                        autocomplete="family-name"
+                                        required
+                                    >
+                                </div>
+                            </div>
+
+                            <!-- Address -->
+                            <div class="mb-4">
+                                <label for="address" class="visually-hidden">
+                                    Address
+                                </label>
+                                
+                                <input 
+                                    type="text" 
+                                    class="form-control"
+                                    id="address" 
+                                    name="address"
+                                    placeholder="Address" 
+                                    autocomplete="address-line1"
+                                    required
+                                >
+                            </div>
+
+                            <!-- Address 2 -->
+                            <div class="mb-4">
+                                <label for="address-2" class="visually-hidden">
+                                    Address 2
+                                </label>
+
+                                <input 
+                                    type="text" 
+                                    class="form-control"
+                                    id="address-2" 
+                                    name="address2"
+                                    placeholder="Address 2"
+                                    autocomplete="address-line2"
+                                >
+                                
+                            </div>
+
+                            <!-- Country and city -->
+                            <div class="row g-4 mb-4">
+                                <div class="col-12 col-md-6">
+                                    <label for="country" class="visually-hidden">
+                                        Country
+                                    </label>
+                                    <select class="form-select" id="country"
+                                            name="country" autocomplete="country-name" required>
+                                        <option value="">Country</option>
+                                        <option value="New Zealand">New Zealand</option>
+                                    </select>
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <label for="city" class="visually-hidden">
+                                        City
+                                    </label>
+
+                                    <input 
+                                        type="text" 
+                                        class="form-control"
+                                        id="city" 
+                                        name="city"
+                                        placeholder="City" 
+                                        autocomplete="address-level2"
+                                        required
+                                    >
+                                </div>
+                            </div>
+
+                            <!-- Postal code and phone number -->
+                            <div class="row g-4 mb-4">
+                                <div class="col-12 col-md-6">
+                                    <label for="postal-code" class="visually-hidden">
+                                        Zip/Postal Code
+                                    </label>
+
+                                    <input
+                                        type="text"
+                                        class="form-control"
+                                        id="postal-code"
+                                        name="postalCode"
+                                        placeholder="Zip/Postal Code"
+                                        inputmode="numeric"
+                                        maxlength="4"
+                                        pattern="[0-9]{4}"
+                                        autocomplete="postal-code"
+                                        required
+                                    >
+                                </div>
+
+                                <div class="col-12 col-md-6">
+                                    <label for="phone-number" class="visually-hidden">
+                                        Phone Number
+                                    </label>
+
+                                    <input 
+                                        type="tel" 
+                                        class="form-control"
+                                        id="phone-number" 
+                                        name="phone"
+                                        placeholder="Phone Number" 
+                                        autocomplete="tel"
+                                        required
+                                    >
+                                </div>
+                            </div>
+
+                            <!-- Delivery options -->
+                            <fieldset class="delivery-options">
+                                <legend class="visually-hidden">Delivery Options</legend>
+
+                                <div class="row g-4">
+
+                                    <!-- Standard shipping -->
+                                    <div class="col-12 col-md-6">
+                                        <label class="delivery-option">
+                                            <input 
+                                                type="radio" 
+                                                name="delivery"
+                                                value="standard" 
+                                                checked
+                                                required
+                                            >
+                                            <span class="delivery-option-content">
+                                                <span class="delivery-option-title">
+                                                    Standard Shipping
+                                                </span>
+                                                <span class="delivery-option-description">
+                                                    Between 2 - 5 working days
+                                                </span>
+                                            </span>
+                                        </label>
+                                    </div>
+
+                                    <!-- Next day delivery -->
+                                    <div class="col-12 col-md-6">
+                                        <label class="delivery-option">
+                                            <input 
+                                                type="radio" 
+                                                name="delivery"
+                                                value="next-day"
+                                            >
+                                            <span class="delivery-option-content">
+                                                <span class="delivery-option-title">
+                                                    Next Day Delivery - NZ$20
+                                                </span>
+                                                <span class="delivery-option-description">
+                                                    24 hours from checkout
+                                                </span>
+                                            </span>
+                                        </label>
+                                    </div>
+
+                                </div>
+                            </fieldset>
+
+                            <hr class="long-divider">
+
+                            <!-- Form buttons -->
+                            <div class="cart-buttons">
+                                <button type="submit" class="btn cart-next-button">Next</button>
+                                <a href="shop.html" class="btn cart-cancel-button">Cancel</a>
+                            </div>
+
+                        </form>
+                    </div>
+
+                    <!-- Order summary -->
+                    <div class="col-12 col-lg-4">
+                        <div class="order-summary">
+
+                            <h2 class="section-heading">Order Summary</h2>
+                            <hr class="long-divider">
+
+                            <!-- Order items -->
+                            <div class="order-items">
+                                <!-- Cart products will be added using JavaScript -->
+                            </div>
+
+                            <hr class="long-divider">
+
+                            <!-- Coupon section -->
+                            <div class="coupon-section">
+                                <button class="coupon-toggle"
+                                        type="button"
+                                        data-bs-toggle="collapse"
+                                        data-bs-target="#coupon-form"
+                                        aria-expanded="false"
+                                        aria-controls="coupon-form">
+                                    ENTER COUPON CODE
+                                </button>
+
+                                <div class="collapse" id="coupon-form">
+                                    <div class="coupon-form">
+                                        <input 
+                                            type="text"
+                                            class="form-control"
+                                            placeholder="Enter coupon code"
+                                            aria-label="Enter coupon code"
+                                        >
+                                        <button type="button" class="btn coupon-apply-button">
+                                            Apply
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <hr class="long-divider">
+
+                            <!-- Cost breakdown -->
+                            <div class="summary-costs">
+                                <div class="summary-row">
+                                    <span>SUBTOTAL</span>
+                                    <span class="summary-subtotal">NZ$0.00</span>
+                                </div>
+
+                                <div class="summary-row">
+                                    <span>SHIPPING</span>
+                                    <span class="summary-shipping">NZ$0.00</span>
+                                </div>
+
+                                <div class="summary-row">
+                                    <span>TAXES</span>
+                                    <span class="summary-taxes">NZ$0.00</span>
+                                </div>
+                            </div>
+
+                            <hr class="long-divider">
+
+                            <!-- Order total -->
+                            <div class="summary-total">
+                                <span>TOTAL</span>
+                                <span class="summary-total-amount">NZ$0.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container text-center">
+
+            <!-- Footer navigation -->
+            <nav class="footer-navigation" aria-label="Footer navigation">
+                <ul class="list-inline mb-2">
+
+                    <li class="list-inline-item">
+                        <a href="index.html">Home</a>
+                    </li>
+
+                    <li class="list-inline-item">
+                        <a href="coming-soon.html">About</a>
+                    </li>
+
+                    <li class="list-inline-item">
+                        <a href="shop.html">Shop</a>
+                    </li>
+
+                    <li class="list-inline-item">
+                        <a href="coming-soon.html">Help</a>
+                    </li>
+
+                </ul>
+            </nav>
+
+            <!-- Copyright -->
+            <p class="copyright-text mb-0">
+                &copy; Aotearoa Adventure Gear
+            </p>
+        </div>
+    </footer>
+    
+
+    <!-- Bootstrap JavaScript -->
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
